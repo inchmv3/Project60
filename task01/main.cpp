@@ -8,7 +8,7 @@ int main() {
 
 	cout << "x and y before: " << x << "," << y << "\n";
 
-	swapping(&x, &y);
+	swapping(x, y);
 
 	cout << "x and y after: " << x << "," << y << "\n";
 
